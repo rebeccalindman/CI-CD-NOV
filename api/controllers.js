@@ -1,3 +1,4 @@
+// controllers.js
 const { pool } = require('./database');
 
 const getApiStatus = (req, res) => {
